@@ -7,6 +7,11 @@ this project adheres to
 
 ## [Unreleased]
 
+### Changed
+
+- Depends on `@gotgenes/pi-permission-system` 58.1.1 (was 42.2.0), the version
+  the pi-setup profile installs. No source change was needed. [TEE-2913]
+
 ### Added
 
 - `commandTools` config: tool names whose `input` preview is a shell command
